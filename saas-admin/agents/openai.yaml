@@ -1,0 +1,4 @@
+interface:
+  display_name: "SaaS Admin"
+  short_description: "Design SaaS admin pages and track acquisition"
+  default_prompt: "Use $saas-admin to design the admin pages for this product."
